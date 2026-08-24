@@ -4,11 +4,11 @@ ADAPT is a framework for amortizing distillation across both size and variant ax
 It consists of two variants:
 
 - **Two-phase distillation** — distill on a pretraining corpus, then switch to
-  instruction data partway through to allow for effective size interpolation for post-trained models
+  instruction data partway through to allow for effective size interpolation of post-trained models
   on generation and reasoning tasks.
 - **Weight-delta transfer** — carry a distillation delta learned against a base
-  teacher onto a student pruned from that teacher's post-trained counterpart,
-  without redistilling. Approximates the effect of two-phase distillation and allows for zero-shot
+  teacher onto a student pruned from that teacher's post-trained counterpart.
+  Approximates the effect of two-phase distillation and allows for zero-shot
   transfer of distillation effects across post-trained model variants. 
 
 This repo contains code for ADAPT from our EMNLP 2026 Findings paper Thinking at the Right Size: Amortized Distillation Across Post-Trained LLMs. (TODO: paper link to be added)
@@ -118,7 +118,7 @@ With $\theta_{ub}$ and $\theta_{uf}$ the untrained students pruned from the base
 and finetuned teachers, and $\theta_{sb}$ the student distilled against the base
 teacher:
 
-$$\theta_{sf} \approx \theta_{uf} + \alpha\,(\theta_{sb} - \theta_{ub})$$
+$$\theta_{sf} \approx \theta_{uf} + \alpha(\theta_{sb} - \theta_{ub})$$
 
 First build the two untrained students. This is cheap — no training happens:
 
