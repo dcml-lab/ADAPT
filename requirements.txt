@@ -1,0 +1,17 @@
+torch==2.8.0
+datasets==3.6.0
+langdetect==1.0.9
+immutabledict==4.2.2
+transformers==4.57.0
+vllm==0.11.0
+huggingface_hub>=0.20.0
+accelerate==1.6.0
+python-dotenv==1.1.0
+wandb==0.19.9
+numpy>=1.24.0
+pylatexenc==2.10
+# Coding benchmarks: HumanEval+ / MBPP+ (datasets + sandboxed execution/grading)
+evalplus==0.3.1
+# LiveCodeBench (dataset loading + sandboxed grading) is not on PyPI; install the
+# official repo separately:
+#   pip install "git+https://github.com/LiveCodeBench/LiveCodeBench.git"
