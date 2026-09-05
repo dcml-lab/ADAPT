@@ -11,7 +11,9 @@ It consists of two variants:
   Approximates the effect of two-phase distillation and allows for zero-shot
   transfer of distillation effects across post-trained model variants. 
 
-This repo contains code for ADAPT from our EMNLP 2026 Findings paper Thinking at the Right Size: Amortized Distillation Across Post-Trained LLMs. (TODO: paper link to be added)
+This repo contains code for ADAPT from our EMNLP 2026 Findings paper [Thinking at the Right Size: Amortized Distillation Across Post-Trained LLMs](https://arxiv.org/abs/2608.22854). 
+
+The models used in this paper are accessible via Huggingface through [this collection](https://huggingface.co/collections/Harvard-DCML/adapt). 
 
 ## Table of contents
 
@@ -208,5 +210,14 @@ Nemotron pipelines at a local data dump.
 IFEval and carry their original Apache-2.0 headers.
 
 ## Citation
-
-TODO: Update citation
+```
+@misc{zhou2026thinkingrightsizeamortized,
+      title={Thinking at the Right Size: Amortized Distillation Across Post-Trained LLMs}, 
+      author={Yan Zhou and Sara Kangaslahti and Jonathan Geuter and Nihal V. Nayak and Marco Fumero and Francesco Locatello and David Alvarez-Melis},
+      year={2026},
+      eprint={2608.22854},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2608.22854}, 
+}
+```
